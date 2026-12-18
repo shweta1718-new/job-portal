@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form[data-validate]').forEach(form=>{form.addEventListener('submit',e=>{const password=form.querySelector('input[name="password"]');if(password&&password.value.length<8){e.preventDefault();alert('Password must be at least 8 characters.');}});});});

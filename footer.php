@@ -1,0 +1,1 @@
+</main><footer>CareerConnect · PHP & MySQL portfolio project</footer><script src="script.js"></script></body></html>
